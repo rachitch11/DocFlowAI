@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+psycopg2-binary
+asyncpg
+alembic
+python-jose[cryptography]
+pydantic[email]
+pydantic-settings
+httpx
+redis
+celery
+python-dotenv
+boto3
+resend
+python-multipart
